@@ -1,0 +1,70 @@
+{
+  "_comment": "Dummy values. Replace with the applicant's answers. Leave any field empty (\"\") to leave its box blank, for example ID numbers the applicant prefers to write by pen. Dates as dd-mm-yyyy.",
+
+  "surname": "ROSSI",
+  "surname_at_birth": "",
+  "first_names": "MARIO",
+  "date_of_birth": "01-02-1990",
+  "place_of_birth": "Tabriz",
+  "country_of_birth": "Iran",
+  "current_nationality": "Iranian",
+  "nationality_at_birth": "",
+  "other_nationalities": "",
+  "sex": "male",
+  "civil_status": "married",
+  "national_id_number": "",
+
+  "travel_document": "ordinary_passport",
+  "passport_number": "",
+  "passport_issue_date": "01-01-2025",
+  "passport_valid_until": "01-01-2030",
+  "passport_issued_by": "Iran",
+
+  "home_address": "Example Str. 1, Apt. 2, Yerevan 0001, Armenia",
+  "email": "name@example.com",
+  "phone": "+374 00 000000",
+
+  "residence_in_other_country": "yes",
+  "residence_permit_type": "Permanent residence card",
+  "residence_permit_number": "",
+  "residence_valid_until": "01-01-2030",
+
+  "occupation": "Self-employed: IT consultant (individual entrepreneur)",
+  "employer": "Individual Entrepreneur Mario Rossi, Example Str. 1, Yerevan 0001, Armenia, +374 00 000000",
+
+  "purpose": "tourism",
+  "purpose_details": "Tourism in Italy and Spain: Rome (6-8 Apr), Catania (8-12 Apr), Valencia (12-15 Apr), Ibiza (15-18 Apr), Rome (18-19 Apr).",
+  "main_destination": "Italy (other destination: Spain)",
+  "first_entry": "Italy",
+  "entries": "multiple",
+  "arrival_date": "06-04-2027",
+  "departure_date": "19-04-2027",
+  "duration_days": "14",
+
+  "fingerprints_collected_before": "no",
+  "previous_fingerprints_date": "",
+  "previous_visa_sticker_number": "",
+
+  "accommodation": "HOTEL NAME, Rome (6-8 April 2027). Other hotels in Catania, Valencia, Ibiza and Rome: bookings attached",
+  "accommodation_address": "Via Example 1, 00100 Rome, Italy",
+  "accommodation_phone": "+39 000 000 0000",
+
+  "costs": ["by_applicant", "cash", "credit_card", "prepaid_transport"],
+
+  "_box_33": "Only if someone other than the applicant fills in the form (an agent or helper).",
+  "filled_by_name": "",
+  "filled_by_email": "",
+  "filled_by_phone": "",
+  "place_and_date": "Yerevan, 18-12-2026",
+
+  "_choices": {
+    "sex": ["male", "female", "other"],
+    "civil_status": ["single", "married", "registered_partnership", "separated", "divorced", "widowed", "other"],
+    "travel_document": ["ordinary_passport", "diplomatic_passport", "service_passport", "official_passport", "special_passport"],
+    "residence_in_other_country": ["no", "yes"],
+    "purpose": ["tourism", "business", "visiting_family_or_friends", "cultural", "sports", "official_visit", "medical", "study", "airport_transit"],
+    "entries": ["single", "two", "multiple"],
+    "fingerprints_collected_before": ["no", "yes"],
+    "costs": ["by_applicant", "cash", "travellers_cheques", "credit_card", "prepaid_accommodation", "prepaid_transport"]
+  }
+}
